@@ -24,6 +24,7 @@ jobs:
         run: |
           unzip -q src.zip
           cd Mi-Freeform-glass
+          sed -i '/storeFile file(/d' app/build.gradle
           chmod +x gradlew
           ./gradlew assembleDebug --no-daemon
 
